@@ -1,0 +1,12 @@
+# Compiled executables
+*.exe
+*.o
+*.obj
+
+# Build folders
+build/
+bin/
+
+# Output files (optional)
+output.txt
+graph_output.txt
